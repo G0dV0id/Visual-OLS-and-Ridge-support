@@ -4,6 +4,10 @@ An interactive Streamlit lab for exploring why ridge regression stabilises linea
 
 The app generates synthetic datasets with controllable feature count, correlation, feature scale, noise, and sample size. It then visualises the resulting diagnostics and regression geometry.
 
+## Project status
+
+The interactive learning lab is implemented. It is intended to build intuition through synthetic experiments, not to serve as a benchmark suite. Simulations are stochastic, and the current OLS normal-equation solver has known numerical-stability limitations described below.
+
 ## What you can explore
 
 | View | What it demonstrates |
